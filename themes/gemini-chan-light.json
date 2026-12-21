@@ -1,0 +1,62 @@
+{
+  "id": "gemini-chan-light",
+  "label": "Gemini 娘",
+  "mode": "light",
+  "seeds": {
+    "background": "#F0EEF9",
+    "foreground": "#1D1633",
+    "primary": "#6D4AFF",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#BE185D",
+    "sidebar": "#E7E3F5",
+    "card": "#FFFFFF",
+    "homeGlow": "#A78BFA2E",
+    "border": "#6D4AFF21",
+    "cardBorder": "#EC489924",
+    "link": "#5B3FE6",
+    "success": "#0B875B",
+    "warning": "#B45309",
+    "error": "#D12948",
+    "sidebarStrong": "#DDD7F2",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#6D4AFF40",
+    "cardBorderStrong": "#EC489942"
+  },
+  "syntax": {
+    "comment": "#706599",
+    "punctuation": "#5B5185",
+    "property": "#2563EB",
+    "deleted": "#D12948",
+    "inserted": "#0B875B",
+    "tag": "#BE185D",
+    "constant": "#B45309",
+    "number": "#C2410C",
+    "string": "#0E7A5F",
+    "attrName": "#6D28D9",
+    "builtin": "#7C3AED",
+    "operator": "#0369A1",
+    "variable": "#251C42",
+    "attrValue": "#0E7A5F",
+    "keyword": "#A21CAF",
+    "function": "#5B3FE6",
+    "className": "#A16207",
+    "regex": "#0F766E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chatColumn": {
+      "src": "assets/chat-col-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

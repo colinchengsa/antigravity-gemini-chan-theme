@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="hBg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E153E"/>
+      <stop offset="55%" stop-color="#3B2378"/>
+      <stop offset="100%" stop-color="#6B2FA0"/>
+    </linearGradient>
+    <linearGradient id="hHair" x1="28" y1="22" x2="100" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C7CF8"/>
+      <stop offset="55%" stop-color="#B084FC"/>
+      <stop offset="100%" stop-color="#F0ABFC"/>
+    </linearGradient>
+    <linearGradient id="hStar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="50%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#F9A8D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="28" fill="url(#hBg)"/>
+  <rect x="12.75" y="12.75" width="102.5" height="102.5" rx="27.25" fill="none" stroke="#D8B4FE" stroke-opacity="0.48" stroke-width="1.5"/>
+  <!-- Fluffy purple cat ears -->
+  <path d="M35 49 L27 23 L52 35 Z" fill="url(#hHair)" stroke="#3B1D6A" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M36 44 L32 29 L46 36 Z" fill="#F9A8D4"/>
+  <path d="M93 49 L101 23 L76 35 Z" fill="url(#hHair)" stroke="#3B1D6A" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M92 44 L96 29 L82 36 Z" fill="#F9A8D4"/>
+  <!-- Twin mini side buns -->
+  <circle cx="31" cy="57" r="9.5" fill="url(#hHair)" stroke="#3B1D6A" stroke-width="1.5"/>
+  <circle cx="97" cy="57" r="9.5" fill="url(#hHair)" stroke="#3B1D6A" stroke-width="1.5"/>
+  <!-- Flowing wavy purple-pink hair -->
+  <path d="M35 64 C33 41 47 31 64 31 C81 31 95 41 93 64 C96 81 101 93 95 100 C87 95 85 88 83 80 L45 80 C43 88 41 95 33 100 C27 93 32 81 35 64 Z" fill="url(#hHair)"/>
+  <!-- Ahoge -->
+  <path d="M64 32 C61 21 69 17 73 21 C68 22 67 27 67 32 Z" fill="url(#hHair)"/>
+  <!-- Face -->
+  <ellipse cx="64" cy="66" rx="21.5" ry="19" fill="#FFF3F6"/>
+  <!-- Fluffy bangs -->
+  <path d="M42 60 C46 43 56 38 64 38 C72 38 82 43 86 60 C80 51 75 50 72 58 C68 49 61 49 58 59 C54 49 48 52 42 60 Z" fill="url(#hHair)"/>
+  <!-- Iconic Heterochromatic Eyes: Left Rose-Pink, Right Golden-Amber -->
+  <ellipse cx="54.5" cy="67" rx="4.6" ry="5.2" fill="#DB2777"/>
+  <ellipse cx="54.5" cy="66" rx="2.4" ry="2.8" fill="#831843"/>
+  <circle cx="53.1" cy="64.8" r="1.7" fill="#FFFFFF"/>
+  <circle cx="56.0" cy="69.2" r="1.1" fill="#FBCFE8"/>
+  <ellipse cx="73.5" cy="67" rx="4.6" ry="5.2" fill="#F59E0B"/>
+  <ellipse cx="73.5" cy="66" rx="2.4" ry="2.8" fill="#78350F"/>
+  <circle cx="72.1" cy="64.8" r="1.7" fill="#FFFFFF"/>
+  <circle cx="75.0" cy="69.2" r="1.1" fill="#FEF08A"/>
+  <!-- Blush & playful cat smile with tiny fang -->
+  <ellipse cx="47.5" cy="72.5" rx="3.4" ry="1.7" fill="#FB7185" opacity="0.55"/>
+  <ellipse cx="80.5" cy="72.5" rx="3.4" ry="1.7" fill="#FB7185" opacity="0.55"/>
+  <path d="M59.5 74.5 Q64 78.8 68.5 74.5" fill="none" stroke="#9D4E6D" stroke-width="1.9" stroke-linecap="round"/>
+  <polygon points="66.2,75.4 67.6,75.2 66.9,77.2" fill="#FFFFFF"/>
+  <!-- Gold-trimmed iridescent Gemini 4-point star hairpin -->
+  <path d="M87 35 L90.2 44.8 L100 48 L90.2 51.2 L87 61 L83.8 51.2 L74 48 L83.8 44.8 Z" fill="url(#hStar)" stroke="#FBBF24" stroke-width="1.4" stroke-linejoin="round"/>
+</svg>
